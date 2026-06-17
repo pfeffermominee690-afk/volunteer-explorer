@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.npm-cache/
+*.tsbuildinfo
+*.log
+.volunteer-explorer-server.pid
+.env
+.env.local
+.env.*.local

@@ -1,0 +1,29 @@
+{
+  "name": "volunteer-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build && node scripts/preview.mjs",
+    "build": "tsc -b && node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "serve": "node scripts/static-server.mjs",
+    "stop": "node scripts/stop-server.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.108.2",
+    "lucide-react": "^0.468.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.0",
+    "vite": "^7.0.0"
+  }
+}
